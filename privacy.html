@@ -13,26 +13,28 @@
 <nav><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html">Privacy</a></nav>
 
 <h1>Privacy Policy</h1>
-<p class="muted">Last updated September 19, 2026</p>
+<p class="muted">Last updated December 2, 2026</p>
 
-<p>RoundReplay records your golf swing so it can replay it to you. This policy explains what the app handles and where it goes. The short version: everything stays on your phone unless you choose to share it.</p>
+<p>RoundReplay records your golf swing so it can replay it to you. Your recordings and scores are stored on your phone. Course lookup and search send location or course queries to map and rating services, as described below. You choose whether to share recordings or copy them to Photos.</p>
 
 <h2>What the app uses</h2>
 <div class="card">
 <p><strong>Camera and microphone.</strong> The app records video and audio while a Practice or Play session is open, to capture your swing and to hear the ball being struck. Recordings are stored only on your device, in the app's own storage.</p>
-<p><strong>Photos.</strong> If you turn on Copy to Photos, or export a replay, the app writes a copy of that video to your Photos library. It never reads your existing photos or videos.</p>
-<p><strong>Location.</strong> In Play, with your permission, the app uses your location while the hole screen is open to show where you are on the hole and the distance to the green, and stores one location point per shot alongside that shot. To find the course, it sends your approximate position, rounded to about 100 meters, to OpenStreetMap's public map service each time you open Play, until a course is found, and downloads that course's layout, which is then kept on your device. Once, after updating to a version with course maps, it also sends one stored shot position from each earlier round so those rounds can be matched to their courses. If you search for courses, the app sends the position of the area you are searching to the same service, and a city or ZIP you type is looked up through Apple's geocoding service. Location is never used in Practice and never leaves the phone otherwise.</p>
+<p><strong>Photos.</strong> If you turn on Copy to Photos, or choose Copy to Photos for an exported replay, the app writes a copy of that video to your Photos library. It reads only the videos you pick yourself in Apple's video picker when you import swings, and copies those into the app's own storage on your phone. It never reads any other photos or videos, and it never changes or deletes the originals.</p>
+<p><strong>Location.</strong> With your permission, Play uses your location to find courses on your phone. While the hole screen is open, it shows your position and yardages, advances holes as you move, and stores a location point with each shot when a usable fix is available. The Nearby browser for posting scores also samples your location to find courses. Location is never used in Practice.</p>
+<p><strong>Course maps and place search.</strong> The app carries a list of golf courses from OpenStreetMap (name and center point) and checks GitHub Pages, where we host it, at most once a day for a newer copy. Searching for courses to play, checking which course you are on when a round starts, and matching earlier rounds to courses all read that list on your phone, and no coordinates leave the phone for them. (The separate course search for posting scores, described next, works differently.) GitHub Pages sees your phone's IP address, as any web server does. The app downloads a course's hole maps from GitHub Pages, where we also host them, by course identifier, and keeps them on your device. It does this when you pick a course, and when a round starts or when the app matches earlier rounds to courses (using one saved shot position per older round without a course), for the nearest courses within 2 km until one has hole maps. Because each course has a known location, this tells GitHub Pages roughly where your phone is or was. A city, ZIP or other place query you submit is sent to Apple's geocoding service. The course list is © OpenStreetMap contributors, available under the ODbL 1.0.</p>
+<p><strong>Course ratings and nearby search.</strong> To find courses and rated tees for posting scores, the app sends course search text and, when supplied, a saved course's center to OpenGolfAPI. Its Nearby browser sends your sampled latitude and longitude to OpenGolfAPI. These coordinates are not rounded to three decimal places by the app. Course details are requested by provider course identifier. Scores, recordings and player identity are not included in these requests. Search results and rating details are cached on your device; fresh entries are reused for seven days, and a refresh requests current data. Older cached results may remain available if a request fails.</p>
 </div>
 
 <h2>What we do not do</h2>
 <ul>
-<li>We do not upload your videos, audio, or location to any server. The one exception is the course lookup, the one-time matching of earlier rounds, and the search above, which send an approximate position to OpenStreetMap (and a typed place name to Apple) and nothing else.</li>
+<li>The app does not upload your recordings or scores to the course services. It sends the list check and course identifiers to GitHub Pages and a place query to Apple, as described above. For posting scores it sends course search text and locations to OpenGolfAPI, as described above. Sharing a recording uses the service you choose.</li>
 <li>We do not run analytics, advertising, or tracking of any kind in the app.</li>
 <li>We do not collect your name, email address, or account information. The app has no accounts.</li>
 </ul>
 
 <h2>Subscriptions</h2>
-<p>Round Replay Pro is sold as an auto-renewable subscription through Apple. Apple handles the purchase, billing, and your payment details; the app only learns whether a subscription is active. Apple's handling of that information is covered by <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
+<p>RoundReplay Pro is sold as an auto-renewable subscription through Apple. Apple handles the purchase, billing, and your payment details; the app only learns whether a subscription is active. Apple's handling of that information is covered by <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a>.</p>
 
 <h2>Sharing</h2>
 <p>When you share a clip or a replay, the app hands the video to the iOS share sheet. What happens after that is governed by the app or service you share it with.</p>
